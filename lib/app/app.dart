@@ -12,7 +12,7 @@ class SadiaFitnessZone extends StatelessWidget {
     final session = Supabase.instance.client.auth.currentSession;
 
     return MaterialApp(
-      title: "Top Talent Agency",
+      title: "Sadia Fitness Zone",
       debugShowCheckedModeBanner: false,
       home: session != null ? const AppShell() : const LoginScreen(),
     );

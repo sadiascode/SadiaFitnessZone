@@ -174,10 +174,10 @@ class PrivacyPolicy extends StatelessWidget {
             SizedBox(height: 5),
             Text(
               "For privacy-related questions or to exercise your rights:\n\n"
-                  "Privacy Officer: privacy@toptalentagency.com\n"
-                  "Gym Support: support@toptalentagency.com\n"
+                  "Privacy Officer: privacy@sadiasteam.com\n"
+                  "Gym Support: sadiasteam@gmail.com\n"
                   "Phone: +880 1234-567890\n"
-                  "Address: Top Talent Agency, Privacy Department, Dhaka, Bangladesh\n\n"
+                  "Address: Sadia Fitness Zone, Privacy Department, Dhaka, Bangladesh\n\n"
                   "Response Time: We respond to privacy inquiries within 5 business days.",
               style: TextStyle(fontSize: 16, color: Colors.white.withValues(alpha: 0.8)),
             ),
