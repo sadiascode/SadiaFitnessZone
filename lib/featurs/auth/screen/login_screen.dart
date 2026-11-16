@@ -42,12 +42,12 @@ class _LoginScreenState extends State<LoginScreen> {
     //     password: password.text,
     //   );
 
-      // if (response.user != null) {
-        Navigator.pushAndRemoveUntil(
-          context,
-          MaterialPageRoute(builder: (_) => const AppShell()),
-              (route) => false,
-        );
+    // if (response.user != null) {
+    Navigator.pushAndRemoveUntil(
+      context,
+      MaterialPageRoute(builder: (_) => const AppShell()),
+      (route) => false,
+    );
     //   } else {
     //     ScaffoldMessenger.of(context).showSnackBar(
     //       const SnackBar(content: Text('Invalid email or password')),
@@ -81,110 +81,123 @@ class _LoginScreenState extends State<LoginScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: const Color(0xFF0F172A),
-      body: CustomScreen(
-        svgPath: 'assets/logo.png',
-        svgHeight: 180,
-        svgWidth: 130,
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Center(
-              child: const Text(
-                "Welcome to Sadia Fitness Zone",
-                style: TextStyle(
-                    fontSize: 18,
-                    fontWeight: FontWeight.w600,
-                    color: Colors.black87),
-              ),
-            ),
-            const SizedBox(height: 16),
-            const Text("Enter Email", style: TextStyle(color: Colors.black87)),
-            const SizedBox(height: 6),
-            CustomTextfield(
-              hintText: "Enter Your Email",
-              controller: email,
-            ),
-            const SizedBox(height: 12),
-            const Text("Password", style: TextStyle(color: Colors.black87)),
-            const SizedBox(height: 6),
-            CustomTextfield(
-              hintText: "Enter Your Password",
-              isPassword: true,
-              controller: password,
-            ),
-            const SizedBox(height: 10),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+      body: SafeArea(
+        child: CustomScreen(
+          svgPath: 'assets/logo.png',
+          svgHeight: 180,
+          svgWidth: 130,
+          child: SingleChildScrollView(
+            keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Row(
-                  children: [
-                    Checkbox(
-                      value: rememberMe,
-                      onChanged: (bool? value) {
-                        setState(() {
-                          rememberMe = value ?? false;
-                        });
-                      },
-                      checkColor: Colors.white,
-                      activeColor: const Color(0xff3CB189),
-                      materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                Center(
+                  child: const Text(
+                    "Welcome to Sadia Fitness Zone",
+                    style: TextStyle(
+                      fontSize: 18,
+                      fontWeight: FontWeight.w600,
+                      color: Colors.black87,
                     ),
-                    const SizedBox(width: 4),
-                    const Text(
-                      "Remember Me",
-                      style: TextStyle(fontSize: 14, color: Colors.black87),
+                  ),
+                ),
+                const SizedBox(height: 16),
+                const Text(
+                  "Enter Email",
+                  style: TextStyle(color: Colors.black87),
+                ),
+                const SizedBox(height: 6),
+                CustomTextfield(
+                  hintText: "Enter Your Email",
+                  controller: email,
+                ),
+                const SizedBox(height: 12),
+                const Text("Password", style: TextStyle(color: Colors.black87)),
+                const SizedBox(height: 6),
+                CustomTextfield(
+                  hintText: "Enter Your Password",
+                  isPassword: true,
+                  controller: password,
+                ),
+                const SizedBox(height: 10),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    Row(
+                      children: [
+                        Checkbox(
+                          value: rememberMe,
+                          onChanged: (bool? value) {
+                            setState(() {
+                              rememberMe = value ?? false;
+                            });
+                          },
+                          checkColor: Colors.white,
+                          activeColor: const Color(0xff3CB189),
+                          materialTapTargetSize:
+                              MaterialTapTargetSize.shrinkWrap,
+                        ),
+                        const SizedBox(width: 4),
+                        const Text(
+                          "Remember Me",
+                          style: TextStyle(fontSize: 14, color: Colors.black87),
+                        ),
+                      ],
+                    ),
+                    TextButton(
+                      onPressed: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (_) => const ForgetScreen(),
+                          ),
+                        );
+                      },
+                      child: const Text(
+                        "Forgot Password?",
+                        style: TextStyle(
+                          fontSize: 14,
+                          color: Color(0xff3CB189),
+                        ),
+                      ),
                     ),
                   ],
                 ),
-                TextButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(builder: (_) => const ForgetScreen()),
-                    );
-                  },
-                  child: const Text(
-                    "Forgot Password?",
-                    style: TextStyle(fontSize: 14, color: Color(0xff3CB189)),
-                  ),
-                ),
-              ],
-            ),
-            const SizedBox(height: 10),
-            loading
-                ? const Center(child: CircularProgressIndicator())
-                : CustomButton(
-                    text: "Sign in",
-                    onTap: login,
-                  ),
-            const SizedBox(height: 16),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                const Text(
-                  "Don't have an account? ",
-                  style: TextStyle(color: Colors.black87, fontSize: 14),
-                ),
-                GestureDetector(
-                  onTap: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                          builder: (_) => const SignupScreen()),
-                    );
-                  },
-                  child: const Text(
-                    "Sign Up",
-                    style: TextStyle(
-                      color: Color(0xff3CB189),
-                      fontWeight: FontWeight.bold,
-                      fontSize: 14,
+                const SizedBox(height: 10),
+                loading
+                    ? const Center(child: CircularProgressIndicator())
+                    : CustomButton(text: "Sign in", onTap: login),
+                const SizedBox(height: 16),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    const Text(
+                      "Don't have an account? ",
+                      style: TextStyle(color: Colors.black87, fontSize: 14),
                     ),
-                  ),
+                    GestureDetector(
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (_) => const SignupScreen(),
+                          ),
+                        );
+                      },
+                      child: const Text(
+                        "Sign Up",
+                        style: TextStyle(
+                          color: Color(0xff3CB189),
+                          fontWeight: FontWeight.bold,
+                          fontSize: 14,
+                        ),
+                      ),
+                    ),
+                  ],
                 ),
               ],
             ),
-          ],
+          ),
         ),
       ),
     );
