@@ -34,7 +34,6 @@ class _CustomScreenState extends State<CustomScreen> {
                 end: Alignment.bottomRight,
                 colors: AppColors.primaryGradient,
               ),
-              borderRadius: BorderRadius.circular(12),
             ),
           ),
           Positioned(
