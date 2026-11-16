@@ -1,12 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import 'package:todo/common/custom_color.dart';
 import 'package:todo/featurs/auth/screen/signup_screen.dart';
-import 'package:todo/featurs/home%20/screen/home_screen.dart';
 import '../../../common/custom_button.dart';
 import '../../../common/app_shell.dart';
 import '../widget/custom_screen.dart';
 import '../widget/custom_text_field.dart';
 import 'forget_screen.dart';
+import 'package:todo/common/custom_color.dart'
+    '';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -80,7 +82,7 @@ class _LoginScreenState extends State<LoginScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFF0F172A),
+      backgroundColor:const Color(0xFF0F172A),
       body: SafeArea(
         child: CustomScreen(
           svgPath: 'assets/logo.png',

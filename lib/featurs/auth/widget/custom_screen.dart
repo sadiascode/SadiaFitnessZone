@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 
+import '../../../common/custom_color.dart';
 
 class CustomScreen extends StatefulWidget {
   final String svgPath;
@@ -26,8 +27,16 @@ class _CustomScreenState extends State<CustomScreen> {
     return Scaffold(
       body: Stack(
         children: [
-          Container(color: Color(0xffF7F7F7)),
-
+          Container(
+            decoration: BoxDecoration(
+              gradient: const LinearGradient(
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+                colors: AppColors.primaryGradient,
+              ),
+              borderRadius: BorderRadius.circular(12),
+            ),
+          ),
           Positioned(
             top: 110,
             left: 10,
@@ -41,7 +50,6 @@ class _CustomScreenState extends State<CustomScreen> {
               ),
             ),
           ),
-
 
           Align(
             alignment: Alignment.bottomCenter,
