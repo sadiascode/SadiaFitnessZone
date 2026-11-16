@@ -3,8 +3,8 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import '../common/app_shell.dart';
 import '../featurs/auth/screen/login_screen.dart';
 
-class Todo extends StatelessWidget {
-  const Todo({super.key});
+class SadiaFitnessZone extends StatelessWidget {
+  const SadiaFitnessZone({super.key});
 
   @override
   Widget build(BuildContext context) {

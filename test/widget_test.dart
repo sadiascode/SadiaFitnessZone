@@ -12,7 +12,7 @@ import 'package:todo/app/app.dart' hide Supabase;
 void main() {
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {
     // Build our app and trigger a frame.
-    await tester.pumpWidget(const Todo());
+    await tester.pumpWidget(const SadiaFitnessZone());
 
     // Verify that our counter starts at 0.
     expect(find.text('0'), findsOneWidget);

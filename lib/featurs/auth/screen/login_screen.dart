@@ -32,42 +32,42 @@ class _LoginScreenState extends State<LoginScreen> {
       return;
     }
 
-    setState(() {
-      loading = true;
-    });
+    // setState(() {
+    //   loading = true;
+    // });
+    //
+    // try {
+    //   // final response = await supabase.auth.signInWithPassword(
+    //     email: email.text.trim(),
+    //     password: password.text,
+    //   );
 
-    try {
-      final response = await supabase.auth.signInWithPassword(
-        email: email.text.trim(),
-        password: password.text,
-      );
-
-      if (response.user != null) {
+      // if (response.user != null) {
         Navigator.pushAndRemoveUntil(
           context,
           MaterialPageRoute(builder: (_) => const AppShell()),
               (route) => false,
         );
-      } else {
-        ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('Invalid email or password')),
-        );
-      }
-    } on AuthException catch (e) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(e.message)),
-      );
-    } catch (e) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('Unexpected error: $e')),
-      );
-    } finally {
-      if (mounted) {
-        setState(() {
-          loading = false;
-        });
-      }
-    }
+    //   } else {
+    //     ScaffoldMessenger.of(context).showSnackBar(
+    //       const SnackBar(content: Text('Invalid email or password')),
+    //     );
+    //   }
+    // } on AuthException catch (e) {
+    //   ScaffoldMessenger.of(context).showSnackBar(
+    //     SnackBar(content: Text(e.message)),
+    //   );
+    // } catch (e) {
+    //   ScaffoldMessenger.of(context).showSnackBar(
+    //     SnackBar(content: Text('Unexpected error: $e')),
+    //   );
+    // } finally {
+    //   if (mounted) {
+    //     setState(() {
+    //       loading = false;
+    //     });
+    //   }
+    // }
   }
 
   @override
