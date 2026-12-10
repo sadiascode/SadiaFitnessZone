@@ -1,13 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
-import 'package:todo/featurs/auth/screen/login_screen.dart';
-import 'package:todo/featurs/profile%20/screen/edit_screen.dart';
-import 'package:todo/featurs/profile%20/screen/myprofile_screen.dart';
 import '../../../common/app_shell.dart';
 import '../../../common/custom_color.dart';
+import '../../auth/screen/login_screen.dart';
 import '../widget/custom_edit.dart';
 import '../widget/custom_minibutton.dart';
 import '../widget/custom_new.dart';
+import 'myprofile_screen.dart';
 import 'privacy_policy.dart';
 import 'terms_conditions.dart';
 

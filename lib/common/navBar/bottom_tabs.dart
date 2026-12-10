@@ -1,11 +1,10 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:todo/featurs/chat/screen%20/chat_screen.dart';
-import 'package:todo/featurs/features/screen/features_screen.dart';
-
-import '../../featurs/home /screen/home_screen.dart';
-import '../../featurs/nutrition/screen/nutrition_screen.dart';
-import '../../featurs/profile /screen/profile_screen.dart';
+import '../../features/chat/screen /chat_screen.dart';
+import '../../features/home /screen/home_screen.dart';
+import '../../features/nutrition/screen/nutrition_screen.dart';
+import '../../features/profile /screen/profile_screen.dart';
+import '../../features/screen/features_screen.dart';
 import 'bottom_tab_item.dart';
 
 final List<BottomTabItem> bottomTabs = [

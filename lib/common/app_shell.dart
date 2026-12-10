@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import '../featurs/chat/screen /chat_screen.dart';
-import '../featurs/features/screen/features_screen.dart';
-import '../featurs/home /screen/home_screen.dart';
-import '../featurs/nutrition/screen/nutrition_screen.dart';
-import '../featurs/profile /screen/profile_screen.dart';
+import '../features/chat/screen /chat_screen.dart';
+import '../features/home /screen/home_screen.dart';
+import '../features/nutrition/screen/nutrition_screen.dart';
+import '../features/profile /screen/profile_screen.dart';
+import '../features/screen/features_screen.dart';
 import 'navBar/bottom_tab_item.dart';
 import 'navBar/custom_bottom_nav.dart';
 

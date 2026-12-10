@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:todo/featurs/nutrition/screen/food_detail_screen.dart';
-
 import '../../../common/custom_color.dart';
 import '../widget/build_header.dart';
+import 'food_detail_screen.dart';
 
 class FoodItem {
   final String name;

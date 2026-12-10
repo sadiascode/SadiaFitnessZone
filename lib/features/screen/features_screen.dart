@@ -1,11 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:todo/featurs/features/screen/cable_screen.dart';
-import 'package:todo/featurs/features/screen/dumbbells_screen.dart';
-import 'package:todo/featurs/features/screen/rowing_machine_screen.dart';
-import 'package:todo/featurs/features/screen/smith_screen.dart';
-import 'package:todo/featurs/features/screen/treadmill_screen.dart';
-import 'package:todo/featurs/features/screen/yoga_screen.dart';
-
+import 'package:todo/features/screen/rowing_machine_screen.dart';
+import 'package:todo/features/screen/smith_screen.dart';
+import 'package:todo/features/screen/treadmill_screen.dart';
+import 'package:todo/features/screen/yoga_screen.dart';
+import 'cable_screen.dart';
+import 'dumbbells_screen.dart';
 import 'kettlebells_screen.dart';
 
 class Equipment {

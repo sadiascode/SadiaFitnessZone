@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:todo/common/custom_color.dart';
-import 'package:todo/featurs/auth/screen/signup_screen.dart';
+import 'package:todo/features/auth/screen/signup_screen.dart';
 import '../../../common/custom_button.dart';
 import '../../../common/app_shell.dart';
 import '../widget/custom_screen.dart';

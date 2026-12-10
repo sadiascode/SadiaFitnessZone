@@ -2,7 +2,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:pin_code_fields/pin_code_fields.dart';
-import 'package:todo/featurs/auth/screen/reset_screen.dart';
+import 'package:todo/features/auth/screen/reset_screen.dart';
 import '../../../common/custom_button.dart';
 import '../widget/custom_screen.dart';
 

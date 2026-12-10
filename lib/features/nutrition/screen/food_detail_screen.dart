@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:todo/featurs/nutrition/screen/nutrition_screen.dart';
 import '../../../common/app_shell.dart';
+import 'nutrition_screen.dart';
 
 class FoodDetailData {
   final String description;
