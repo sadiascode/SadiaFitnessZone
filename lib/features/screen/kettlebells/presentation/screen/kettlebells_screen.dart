@@ -1,11 +1,12 @@
 import 'package:flutter/material.dart';
-import '../../../common/app_shell.dart';
-import 'features_screen.dart';
+import '../../../../../../common/app_shell.dart';
+import '../../../features_screen.dart';
 
-class SmithScreen extends StatelessWidget {
+
+class KettlebellsScreen extends StatelessWidget {
   final Equipment item;
 
-  const SmithScreen({super.key, required this.item});
+  const KettlebellsScreen({super.key, required this.item});
 
   @override
   Widget build(BuildContext context) {
@@ -38,6 +39,7 @@ class SmithScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+
             Container(
               height: 200,
               width: double.infinity,
@@ -50,7 +52,6 @@ class SmithScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 16),
-
 
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
@@ -95,6 +96,21 @@ class SmithScreen extends StatelessWidget {
                     border: Border.all(color: primaryGreen.withOpacity(0.5)),
                   ),
                   child: Text(
+                    "Core",
+                    style: TextStyle(
+                      color: primaryGreen,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                ),
+                Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+                  decoration: BoxDecoration(
+                    color: primaryGreen.withOpacity(0.2),
+                    borderRadius: BorderRadius.circular(12),
+                    border: Border.all(color: primaryGreen.withOpacity(0.5)),
+                  ),
+                  child: Text(
                     "Glutes",
                     style: TextStyle(
                       color: primaryGreen,
@@ -110,22 +126,7 @@ class SmithScreen extends StatelessWidget {
                     border: Border.all(color: primaryGreen.withOpacity(0.5)),
                   ),
                   child: Text(
-                    "Quads",
-                    style: TextStyle(
-                      color: primaryGreen,
-                      fontWeight: FontWeight.bold,
-                    ),
-                  ),
-                ),
-                Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
-                  decoration: BoxDecoration(
-                    color: primaryGreen.withOpacity(0.2),
-                    borderRadius: BorderRadius.circular(12),
-                    border: Border.all(color: primaryGreen.withOpacity(0.5)),
-                  ),
-                  child: Text(
-                    "Legs",
+                    "Hips",
                     style: TextStyle(
                       color: primaryGreen,
                       fontWeight: FontWeight.bold,
@@ -134,6 +135,7 @@ class SmithScreen extends StatelessWidget {
                 ),
               ],
             ),
+
             const SizedBox(height: 20),
 
             const Text(
@@ -142,23 +144,22 @@ class SmithScreen extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             const Text(
-              "1. Position yourself under the Smith Machine bar.\n"
-                  "2. Adjust the safety stops and select desired weight.\n"
-                  "3. Perform squats, lunges, or bench presses while keeping control.",
+              "1. Grab a kettlebell by the handle.\n"
+                  "2. Perform kettlebell swings, goblet squats, or Turkish get-ups.\n"
+                  "3. Maintain proper posture and controlled movements throughout.",
               style: TextStyle(color: Colors.white70, fontSize: 14),
             ),
             const SizedBox(height: 20),
 
-            // Tips
             const Text(
               "Tips",
               style: TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 8),
             const Text(
-              "• Always use safety stops to prevent injury.\n"
-                  "• Keep your core engaged during movements.\n"
-                  "• Move in a slow, controlled manner.",
+              "• Start with lighter kettlebells to master form.\n"
+                  "• Keep your core tight during exercises.\n"
+                  "• Avoid jerky movements to prevent injury.",
               style: TextStyle(color: Colors.white70, fontSize: 14),
             ),
             const SizedBox(height: 100),

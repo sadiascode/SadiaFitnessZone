@@ -1,12 +1,11 @@
 import 'package:flutter/material.dart';
-import '../../../common/app_shell.dart';
-import 'features_screen.dart';
+import '../../../../../../common/app_shell.dart';
+import '../../../features_screen.dart';
 
-
-class YogaMatScreen extends StatelessWidget {
+class SmithScreen extends StatelessWidget {
   final Equipment item;
 
-  const YogaMatScreen({super.key, required this.item});
+  const SmithScreen({super.key, required this.item});
 
   @override
   Widget build(BuildContext context) {
@@ -39,7 +38,6 @@ class YogaMatScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-
             Container(
               height: 200,
               width: double.infinity,
@@ -52,6 +50,7 @@ class YogaMatScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 16),
+
 
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
@@ -96,7 +95,7 @@ class YogaMatScreen extends StatelessWidget {
                     border: Border.all(color: primaryGreen.withOpacity(0.5)),
                   ),
                   child: Text(
-                    "Core",
+                    "Glutes",
                     style: TextStyle(
                       color: primaryGreen,
                       fontWeight: FontWeight.bold,
@@ -111,7 +110,7 @@ class YogaMatScreen extends StatelessWidget {
                     border: Border.all(color: primaryGreen.withOpacity(0.5)),
                   ),
                   child: Text(
-                    "Flexibility",
+                    "Quads",
                     style: TextStyle(
                       color: primaryGreen,
                       fontWeight: FontWeight.bold,
@@ -126,7 +125,7 @@ class YogaMatScreen extends StatelessWidget {
                     border: Border.all(color: primaryGreen.withOpacity(0.5)),
                   ),
                   child: Text(
-                    "Balance",
+                    "Legs",
                     style: TextStyle(
                       color: primaryGreen,
                       fontWeight: FontWeight.bold,
@@ -143,22 +142,23 @@ class YogaMatScreen extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             const Text(
-              "1. Unroll your yoga mat on a flat surface.\n"
-                  "2. Practice your yoga poses, stretches, or Pilates routines.\n"
-                  "3. Focus on breathing, posture, and alignment for effectiveness.",
+              "1. Position yourself under the Smith Machine bar.\n"
+                  "2. Adjust the safety stops and select desired weight.\n"
+                  "3. Perform squats, lunges, or bench presses while keeping control.",
               style: TextStyle(color: Colors.white70, fontSize: 14),
             ),
             const SizedBox(height: 20),
 
+            // Tips
             const Text(
               "Tips",
               style: TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 8),
             const Text(
-              "• Choose a quiet space for concentration.\n"
-                  "• Keep your mat clean and cushioned.\n"
-                  "• Move slowly and mindfully to avoid injury.",
+              "• Always use safety stops to prevent injury.\n"
+                  "• Keep your core engaged during movements.\n"
+                  "• Move in a slow, controlled manner.",
               style: TextStyle(color: Colors.white70, fontSize: 14),
             ),
             const SizedBox(height: 100),

@@ -1,12 +1,11 @@
 import 'package:flutter/material.dart';
-import '../../../common/app_shell.dart';
-import 'features_screen.dart';
+import '../../../../../../common/app_shell.dart';
+import '../../../features_screen.dart';
 
-
-class TreadmillScreen extends StatelessWidget {
+class CableScreen extends StatelessWidget {
   final Equipment item;
 
-  const TreadmillScreen({super.key, required this.item});
+  const CableScreen({super.key, required this.item});
 
   @override
   Widget build(BuildContext context) {
@@ -39,6 +38,7 @@ class TreadmillScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+
             Container(
               height: 200,
               width: double.infinity,
@@ -95,7 +95,7 @@ class TreadmillScreen extends StatelessWidget {
                     border: Border.all(color: primaryGreen.withOpacity(0.5)),
                   ),
                   child: Text(
-                    "Legs",
+                    "Chest",
                     style: TextStyle(
                       color: primaryGreen,
                       fontWeight: FontWeight.bold,
@@ -110,7 +110,7 @@ class TreadmillScreen extends StatelessWidget {
                     border: Border.all(color: primaryGreen.withOpacity(0.5)),
                   ),
                   child: Text(
-                    "Glutes",
+                    "Back",
                     style: TextStyle(
                       color: primaryGreen,
                       fontWeight: FontWeight.bold,
@@ -125,7 +125,7 @@ class TreadmillScreen extends StatelessWidget {
                     border: Border.all(color: primaryGreen.withOpacity(0.5)),
                   ),
                   child: Text(
-                    "Cardio",
+                    "Triceps",
                     style: TextStyle(
                       color: primaryGreen,
                       fontWeight: FontWeight.bold,
@@ -142,12 +142,13 @@ class TreadmillScreen extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             const Text(
-              "1. Step on the treadmill and clip the safety key.\n"
-                  "2. Start with a low speed and warm up for 3-5 minutes.\n"
-                  "3. Gradually increase speed and incline for desired intensity.",
+              "1. Adjust the pulleys to desired height.\n"
+                  "2. Select appropriate weight.\n"
+                  "3. Perform chest flies, lat pulldowns, or tricep pushdowns with controlled movements.",
               style: TextStyle(color: Colors.white70, fontSize: 14),
             ),
             const SizedBox(height: 20),
+
 
             const Text(
               "Tips",
@@ -155,9 +156,9 @@ class TreadmillScreen extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             const Text(
-              "• Keep your back straight and look forward.\n"
-                  "• Avoid holding the side rails for better balance.\n"
-                  "• Wear proper running shoes for support.",
+              "• Keep movements slow and controlled.\n"
+                  "• Focus on mind-muscle connection.\n"
+                  "• Avoid shrugging shoulders during exercises.",
               style: TextStyle(color: Colors.white70, fontSize: 14),
             ),
             const SizedBox(height: 100),

@@ -1,11 +1,12 @@
 import 'package:flutter/material.dart';
-import '../../../common/app_shell.dart';
-import 'features_screen.dart';
+import '../../../../../../common/app_shell.dart';
+import '../../../features_screen.dart';
 
-class DumbbellsScreen extends StatelessWidget {
+
+class TreadmillScreen extends StatelessWidget {
   final Equipment item;
 
-  const DumbbellsScreen({super.key, required this.item});
+  const TreadmillScreen({super.key, required this.item});
 
   @override
   Widget build(BuildContext context) {
@@ -94,7 +95,7 @@ class DumbbellsScreen extends StatelessWidget {
                     border: Border.all(color: primaryGreen.withOpacity(0.5)),
                   ),
                   child: Text(
-                    "Arms",
+                    "Legs",
                     style: TextStyle(
                       color: primaryGreen,
                       fontWeight: FontWeight.bold,
@@ -109,7 +110,7 @@ class DumbbellsScreen extends StatelessWidget {
                     border: Border.all(color: primaryGreen.withOpacity(0.5)),
                   ),
                   child: Text(
-                    "Shoulders",
+                    "Glutes",
                     style: TextStyle(
                       color: primaryGreen,
                       fontWeight: FontWeight.bold,
@@ -141,9 +142,9 @@ class DumbbellsScreen extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             const Text(
-              "1. Grab a pair of dumbbells.\n"
-                  "2. Perform bicep curls, shoulder presses, and lunges.\n"
-                  "3. Maintain proper form for safety and effectiveness.",
+              "1. Step on the treadmill and clip the safety key.\n"
+                  "2. Start with a low speed and warm up for 3-5 minutes.\n"
+                  "3. Gradually increase speed and incline for desired intensity.",
               style: TextStyle(color: Colors.white70, fontSize: 14),
             ),
             const SizedBox(height: 20),
@@ -154,9 +155,9 @@ class DumbbellsScreen extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             const Text(
-              "• Start with lighter weights if you are a beginner.\n"
-                  "• Keep your back straight during exercises.\n"
-                  "• Control the movement, avoid swinging the weights.",
+              "• Keep your back straight and look forward.\n"
+                  "• Avoid holding the side rails for better balance.\n"
+                  "• Wear proper running shoes for support.",
               style: TextStyle(color: Colors.white70, fontSize: 14),
             ),
             const SizedBox(height: 100),

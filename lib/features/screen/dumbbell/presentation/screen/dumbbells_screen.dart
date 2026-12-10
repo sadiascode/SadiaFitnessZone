@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import '../../../common/app_shell.dart';
-import 'features_screen.dart';
+import '../../../../../../common/app_shell.dart';
+import '../../../features_screen.dart';
 
-class CableScreen extends StatelessWidget {
+class DumbbellsScreen extends StatelessWidget {
   final Equipment item;
 
-  const CableScreen({super.key, required this.item});
+  const DumbbellsScreen({super.key, required this.item});
 
   @override
   Widget build(BuildContext context) {
@@ -38,7 +38,6 @@ class CableScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-
             Container(
               height: 200,
               width: double.infinity,
@@ -95,7 +94,7 @@ class CableScreen extends StatelessWidget {
                     border: Border.all(color: primaryGreen.withOpacity(0.5)),
                   ),
                   child: Text(
-                    "Chest",
+                    "Arms",
                     style: TextStyle(
                       color: primaryGreen,
                       fontWeight: FontWeight.bold,
@@ -110,7 +109,7 @@ class CableScreen extends StatelessWidget {
                     border: Border.all(color: primaryGreen.withOpacity(0.5)),
                   ),
                   child: Text(
-                    "Back",
+                    "Shoulders",
                     style: TextStyle(
                       color: primaryGreen,
                       fontWeight: FontWeight.bold,
@@ -125,7 +124,7 @@ class CableScreen extends StatelessWidget {
                     border: Border.all(color: primaryGreen.withOpacity(0.5)),
                   ),
                   child: Text(
-                    "Triceps",
+                    "Cardio",
                     style: TextStyle(
                       color: primaryGreen,
                       fontWeight: FontWeight.bold,
@@ -142,13 +141,12 @@ class CableScreen extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             const Text(
-              "1. Adjust the pulleys to desired height.\n"
-                  "2. Select appropriate weight.\n"
-                  "3. Perform chest flies, lat pulldowns, or tricep pushdowns with controlled movements.",
+              "1. Grab a pair of dumbbells.\n"
+                  "2. Perform bicep curls, shoulder presses, and lunges.\n"
+                  "3. Maintain proper form for safety and effectiveness.",
               style: TextStyle(color: Colors.white70, fontSize: 14),
             ),
             const SizedBox(height: 20),
-
 
             const Text(
               "Tips",
@@ -156,9 +154,9 @@ class CableScreen extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             const Text(
-              "• Keep movements slow and controlled.\n"
-                  "• Focus on mind-muscle connection.\n"
-                  "• Avoid shrugging shoulders during exercises.",
+              "• Start with lighter weights if you are a beginner.\n"
+                  "• Keep your back straight during exercises.\n"
+                  "• Control the movement, avoid swinging the weights.",
               style: TextStyle(color: Colors.white70, fontSize: 14),
             ),
             const SizedBox(height: 100),

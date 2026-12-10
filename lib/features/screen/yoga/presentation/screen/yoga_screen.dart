@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
-import '../../../common/app_shell.dart';
-import 'features_screen.dart';
+import '../../../../../../common/app_shell.dart';
+import '../../../features_screen.dart';
 
 
-class KettlebellsScreen extends StatelessWidget {
+class YogaMatScreen extends StatelessWidget {
   final Equipment item;
 
-  const KettlebellsScreen({super.key, required this.item});
+  const YogaMatScreen({super.key, required this.item});
 
   @override
   Widget build(BuildContext context) {
@@ -111,7 +111,7 @@ class KettlebellsScreen extends StatelessWidget {
                     border: Border.all(color: primaryGreen.withOpacity(0.5)),
                   ),
                   child: Text(
-                    "Glutes",
+                    "Flexibility",
                     style: TextStyle(
                       color: primaryGreen,
                       fontWeight: FontWeight.bold,
@@ -126,7 +126,7 @@ class KettlebellsScreen extends StatelessWidget {
                     border: Border.all(color: primaryGreen.withOpacity(0.5)),
                   ),
                   child: Text(
-                    "Hips",
+                    "Balance",
                     style: TextStyle(
                       color: primaryGreen,
                       fontWeight: FontWeight.bold,
@@ -135,7 +135,6 @@ class KettlebellsScreen extends StatelessWidget {
                 ),
               ],
             ),
-
             const SizedBox(height: 20),
 
             const Text(
@@ -144,9 +143,9 @@ class KettlebellsScreen extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             const Text(
-              "1. Grab a kettlebell by the handle.\n"
-                  "2. Perform kettlebell swings, goblet squats, or Turkish get-ups.\n"
-                  "3. Maintain proper posture and controlled movements throughout.",
+              "1. Unroll your yoga mat on a flat surface.\n"
+                  "2. Practice your yoga poses, stretches, or Pilates routines.\n"
+                  "3. Focus on breathing, posture, and alignment for effectiveness.",
               style: TextStyle(color: Colors.white70, fontSize: 14),
             ),
             const SizedBox(height: 20),
@@ -157,9 +156,9 @@ class KettlebellsScreen extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             const Text(
-              "• Start with lighter kettlebells to master form.\n"
-                  "• Keep your core tight during exercises.\n"
-                  "• Avoid jerky movements to prevent injury.",
+              "• Choose a quiet space for concentration.\n"
+                  "• Keep your mat clean and cushioned.\n"
+                  "• Move slowly and mindfully to avoid injury.",
               style: TextStyle(color: Colors.white70, fontSize: 14),
             ),
             const SizedBox(height: 100),
