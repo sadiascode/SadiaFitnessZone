@@ -60,7 +60,7 @@ class _HomeScreenState extends State<HomeScreen> {
       icon: Icons.directions_run,
       featuredTitle: 'Morning 5K Sprint',
       featuredSubtitle: '30 Mins • 320 kcal',
-      featuredImage: 'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?q=80&w=1470&auto=format&fit=crop',
+      featuredImage: 'assets/running.jpeg',
       routines: [
         Routine('Paced Jog', '15 Mins', '200 kcal', Icons.directions_run),
         Routine('Hill Sprints', '20 Mins', '300 kcal', Icons.terrain),
@@ -74,7 +74,7 @@ class _HomeScreenState extends State<HomeScreen> {
       icon: Icons.directions_bike,
       featuredTitle: 'Mountain Trail',
       featuredSubtitle: '45 Mins • 410 kcal',
-      featuredImage: 'https://images.unsplash.com/photo-1475483768296-6163e08872a1?q=80&w=1470&auto=format&fit=crop',
+      featuredImage: 'assets/cycling.jpeg',
       routines: [
         Routine('Endurance Ride', '30 Mins', '350 kcal', Icons.directions_bike),
         Routine('Speed Intervals', '20 Mins', '300 kcal', Icons.speed),
@@ -88,7 +88,7 @@ class _HomeScreenState extends State<HomeScreen> {
       icon: Icons.pool,
       featuredTitle: 'Freestyle Flow',
       featuredSubtitle: '40 Mins • 380 kcal',
-      featuredImage: 'https://images.unsplash.com/photo-1530549387789-4c1017266635?q=80&w=1470&auto=format&fit=crop',
+      featuredImage: 'assets/swimming.jpg',
       routines: [
         Routine('Laps Warm-up', '10 Mins', '200 kcal', Icons.pool),
         Routine('Breath Control', '20 Mins', '300 kcal', Icons.water),
@@ -101,7 +101,7 @@ class _HomeScreenState extends State<HomeScreen> {
       icon: Icons.whatshot,
       featuredTitle: 'Full Body Burn',
       featuredSubtitle: '25 Mins • 450 kcal',
-      featuredImage: 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1470&auto=format&fit=crop',
+      featuredImage: 'assets/hiit.jpg',
       routines: [
         Routine('Burpee Challenge', '10 Mins', '250 kcal', Icons.local_fire_department),
         Routine('Core Crusher', '15 Mins', '300 kcal', Icons.fitness_center),
@@ -396,7 +396,7 @@ class _HomeScreenState extends State<HomeScreen> {
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(24),
         image: DecorationImage(
-          image: NetworkImage(categories[selectedCategory].featuredImage),
+          image: AssetImage(categories[selectedCategory].featuredImage),
           fit: BoxFit.cover,
         ),
       ),
