@@ -39,43 +39,43 @@ class _FeaturesScreenState extends State<FeaturesScreen> {
       name: "Treadmill",
       category: "Cardio",
       description: "A motorized running belt used for walking, jogging, or high-intensity sprints. It builds incredible cardiovascular endurance, burns calories extremely fast, and is perfect for pre-workout warm-ups.",
-      imageUrl: "https://images.pexels.com/photos/3757938/pexels-photo-3757938.jpeg?auto=compress&cs=tinysrgb&w=1470&q=80",
+      imageUrl: "assets/treadmil.jpg",
     ),
     Equipment(
       name: "Dumbbells",
       category: "Free Weights",
       description: "Handheld weights used for isolation and compound exercises. Grab a pair to perform bicep curls, shoulder presses, and lunges to build functional upper and lower body muscle mass.",
-      imageUrl: "https://images.unsplash.com/photo-1574680088814-c9e8a10d8a4d?q=80&w=1469&auto=format&fit=crop",
+      imageUrl: "assets/dumbble.jpeg",
     ),
     Equipment(
       name: "Smith Machine",
       category: "Powerlifting",
       description: "A guided barbell fixed within steel rails. Excellent for safely performing heavy barbell squats, bench presses, and lunges without needing a spotter. Highly effective for isolating the glutes and quads.",
-      imageUrl: "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?q=80&w=1470&auto=format&fit=crop",
+      imageUrl: "assets/smith.webp",
     ),
     Equipment(
       name: "Yoga Mat",
       category: "Flexibility",
       description: "A dedicated cushioned space for bodyweight and stretching exercises. Essential for practicing Yoga poses, doing Pilates routines, improving joint mobility, and enhancing mental mindfulness.",
-      imageUrl: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1520&auto=format&fit=crop",
+      imageUrl: "assets/yoga.webp",
     ),
     Equipment(
       name: "Cable Station",
       category: "Isolation",
       description: "An adjustable dual-pulley system providing constant weight tension from all angles. Perfect for chest flies, lat pulldowns, and tricep pushdowns to sculpt and tone specific upper-body muscle groups.",
-      imageUrl: "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1470&auto=format&fit=crop",
+      imageUrl: "assets/cable.jpeg",
     ),
     Equipment(
       name: "Kettlebells",
       category: "Dynamic Strength",
       description: "Cast-iron weights with a handle used for explosive, full-body movements. Perfect for performing kettlebell swings and goblet squats to build immense core stability and hip power.",
-      imageUrl: "https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=1469&auto=format&fit=crop",
+      imageUrl: "assets/kettl.jpeg",
     ),
     Equipment(
       name: "Rowing Machine",
       category: "Full Body Cardio",
       description: "A machine simulating water rowing for an incredible full-body workout. It maximizes calorie burn by pulling with your back and pushing with your legs, with zero impact on your knees.",
-      imageUrl: "https://images.unsplash.com/photo-1549476464-37392f717541?q=80&w=1469&auto=format&fit=crop",
+      imageUrl: "assets/rowing.jpeg",
     ),
   ];
 
@@ -185,7 +185,7 @@ class _FeaturesScreenState extends State<FeaturesScreen> {
           )
         ],
         image: DecorationImage(
-          image: NetworkImage(item.imageUrl),
+          image: AssetImage(item.imageUrl),
           fit: BoxFit.cover,
         ),
       ),
