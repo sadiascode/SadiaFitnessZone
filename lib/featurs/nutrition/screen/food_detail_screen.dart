@@ -296,33 +296,11 @@ class FoodDetailScreen extends StatelessWidget {
               children: [
                 Hero(
                   tag: 'food_${item.name}',
-                  child: Image.network(
+                  child:  Image.asset(
                     item.imageUrl,
                     height: 320,
                     width: double.infinity,
                     fit: BoxFit.cover,
-                    loadingBuilder: (context, child, progress) {
-                      if (progress == null) return child;
-                      return Container(
-                        height: 320,
-                        color: cardColor,
-                        child: const Center(
-                          child: CircularProgressIndicator(
-                            color: Color(0xFF86CC55),
-                          ),
-                        ),
-                      );
-                    },
-                    errorBuilder: (context, error, stackTrace) {
-                      return Container(
-                        height: 320,
-                        color: cardColor,
-                        child: const Center(
-                          child: Icon(Icons.broken_image,
-                              color: Colors.white38, size: 60),
-                        ),
-                      );
-                    },
                   ),
                 ),
 
