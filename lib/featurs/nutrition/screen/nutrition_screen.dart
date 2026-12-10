@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:todo/featurs/nutrition/screen/food_detail_screen.dart';
 
+import '../../../common/custom_color.dart';
+import '../widget/build_header.dart';
+
 class FoodItem {
   final String name;
   final String description;
@@ -25,14 +28,7 @@ class NutritionScreen extends StatefulWidget {
 }
 
 class _NutritionScreenState extends State<NutritionScreen> {
-  final Color bgColor = const Color(0xFF121215);
-  final Color cardColor = const Color(0xFF1E1E24);
-  final Color primaryGreen = const Color(0xFF86CC55);
-  final Gradient primaryGradient = const LinearGradient(
-    colors: [Color(0xFF86CC55), Color(0xFF1E6BD1)],
-    begin: Alignment.topLeft,
-    end: Alignment.bottomRight,
-  );
+
 
   bool isWeightLoss = true;
 
@@ -42,42 +38,42 @@ class _NutritionScreenState extends State<NutritionScreen> {
       description: "Lean protein packed with fiber from mixed greens. Keeps you full for hours.",
       calories: "320 kcal",
       macros: "35g Protein • 8g Fat",
-      imageUrl: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1470&auto=format&fit=crop",
+      imageUrl: "assets/grilled.jpeg",
     ),
     FoodItem(
       name: "Glazed Salmon Bowl",
       description: "Rich in Omega-3s and combined with quinoa for healthy slow-digesting complex carbs.",
       calories: "450 kcal",
       macros: "40g Protein • 15g Fat",
-      imageUrl: "https://images.unsplash.com/photo-1467003909585-2f8a72700288?q=80&w=1470&auto=format&fit=crop",
+      imageUrl: "assets/Salmon.jpeg",
     ),
     FoodItem(
       name: "Oats & Fresh Berries",
       description: "Low-calorie breakfast powerhouse. Provides excellent morning energy without the sugar crash.",
       calories: "280 kcal",
       macros: "10g Protein • 5g Fat",
-      imageUrl: "https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?q=80&w=1470&auto=format&fit=crop",
+      imageUrl: "assets/Berries.jpeg",
     ),
     FoodItem(
       name: "Avocado & Egg Toast",
       description: "Healthy fats from avocado instantly crush cravings. Paired with whole grain bread.",
       calories: "350 kcal",
       macros: "14g Protein • 18g Fat",
-      imageUrl: "https://images.unsplash.com/photo-1525351484163-7529414344d8?q=80&w=1470&auto=format&fit=crop",
+      imageUrl: "assets/Avocado.jpg",
     ),
     FoodItem(
       name: "Greek Yogurt & Honey",
       description: "Creamy, high-protein snack that satisfies sweet cravings without packing on weight.",
       calories: "180 kcal",
       macros: "20g Protein • 3g Fat",
-      imageUrl: "https://images.pexels.com/photos/29516115/pexels-photo-29516115.jpeg",
+      imageUrl: "assets/greek.jpg",
     ),
     FoodItem(
       name: "Green Detox Smoothie",
       description: "Packed with spinach, green apple, and ginger. An incredibly low-calorie metabolism booster.",
       calories: "150 kcal",
       macros: "4g Protein • 1g Fat",
-      imageUrl: "https://images.unsplash.com/photo-1610970881699-44a5587cabec?q=80&w=1200&auto=format&fit=crop",
+      imageUrl: "assets/Green.jpeg",
     ),
   ];
 
@@ -156,7 +152,7 @@ class _NutritionScreenState extends State<NutritionScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              _buildHeader(),
+              BuildHeader(),
               const SizedBox(height: 30),
               _buildToggleSwitch(),
               const SizedBox(height: 30),
@@ -165,30 +161,6 @@ class _NutritionScreenState extends State<NutritionScreen> {
           ),
         ),
       ),
-    );
-  }
-
-  Widget _buildHeader() {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        const Text(
-          "Nutrition Guide",
-          style: TextStyle(
-            color: Colors.white,
-            fontSize: 28,
-            fontWeight: FontWeight.bold,
-          ),
-        ),
-        const SizedBox(height: 8),
-        Text(
-          "Fuel your body for your exact fitness goals",
-          style: TextStyle(
-            color: Colors.white.withValues(alpha: 0.6),
-            fontSize: 16,
-          ),
-        ),
-      ],
     );
   }
 
@@ -298,7 +270,7 @@ class _NutritionScreenState extends State<NutritionScreen> {
                     bottomLeft: Radius.circular(20),
                   ),
                   image: DecorationImage(
-                    image: NetworkImage(item.imageUrl),
+                    image: AssetImage(item.imageUrl),
                     fit: BoxFit.cover,
                   ),
                 ),
